@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEVC, 4K und EPG: warum dein IPTV-Bild ruckelt und was wirklich hilft</title>
+<meta name="description" content="HEVC-Bitrate, Abendbandbreite und XMLTV-EPG: die drei Ursachen fuer ruckelndes IPTV-Bild, mit den Einstellungen, die es beheben.">
+<link rel="canonical" href="https://streampunkt.github.io/iptv-hevc-4k-epg/">
+<meta name="robots" content="index, follow">
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;max-width:44rem;margin:0 auto;padding:2rem 1.25rem;color:#16181d}h1{font-size:1.85rem;line-height:1.25}h2{font-size:1.2rem;margin-top:1.8rem}a{color:#0b5cad}footer{margin-top:2.5rem;font-size:.9rem;color:#555;border-top:1px solid #e3e3e3;padding-top:1rem}</style>
+</head>
+<body>
+<article>
+<h1>HEVC, 4K und EPG: warum dein IPTV-Bild ruckelt und was wirklich hilft</h1>
+<p>Die meisten IPTV-Probleme sind keine Serverprobleme. Sie entstehen zwischen dem Router und dem Fernseher: falscher Codec, zu wenig Bitrate für 4K, oder eine EPG-Quelle, die nicht mehr antwortet. Wer diese drei Punkte einmal sauber einstellt, hat danach Ruhe.</p>
+<h2>HEVC statt H.264: Was das für die Bitrate bedeutet</h2>
+<p>Ein 4K-Stream in H.264 braucht je nach Sender 25 bis 40 Mbit/s. Derselbe Stream in HEVC (H.265) kommt mit 12 bis 20 Mbit/s aus, bei gleicher Bildqualität. Deshalb senden die meisten Anbieter 4K ausschließlich in HEVC. Das Problem: ältere Fire-TV-Sticks, viele Smart-TV-Baujahre vor 2019 und einige Android-Boxen dekodieren HEVC nur bis 1080p oder gar nicht. Dann bleibt das Bild bei Full HD stehen, obwohl der Stream 4K liefert.</p>
+<p>Prüfen lässt sich das in den Entwickleroptionen der Box oder im Info-Display des Fernsehers: Steht dort 3840x2160 bei 50 oder 60 Hz, dekodiert das Gerät. Steht dort 1920x1080, obwohl du einen 4K-Sender gewählt hast, kann die Hardware den Codec nicht. In dem Fall hilft kein Einstellungswechsel, sondern nur ein Gerät mit HEVC-Hauptprofil Level 5.1.</p>
+<h2>Bandbreite richtig rechnen</h2>
+<p>Faustregel: 25 Mbit/s pro 4K-Bildschirm, plus 5 Mbit/s Reserve für alles andere im Haushalt. Wichtig ist der Durchsatz am Abend, nicht am Mittag. Ein Anschluss mit 250 Mbit/s, der um 20 Uhr auf 30 Mbit/s einbricht, ist für zwei 4K-Streams zu langsam. Miss zweimal: einmal bekabelt, einmal über WLAN im selben Raum wie der Fernseher. Liegt der Unterschied über 40 Prozent, ist das WLAN das Problem, nicht der Anbieter.</p>
+<h2>XMLTV und EPG: warum die Programmzeitschrift leer bleibt</h2>
+<p>Ein EPG, der gestern noch funktionierte und heute leer ist, hat fast immer eine von drei Ursachen:</p>
+<p>Die XMLTV-URL ist abgelaufen. Viele kostenlose Quellen ändern ihre Adresse alle paar Monate. Öffne die URL im Browser: Kommt eine XML-Datei, ist die Quelle in Ordnung. Kommt eine Fehlerseite oder ein Login, ist die Adresse tot.</p>
+<p>Die Zeitzone ist falsch gesetzt. XMLTV liefert UTC. Steht in der App die falsche Zeitzone, verschieben sich alle Sendungen um ein bis zwei Stunden. Das sieht aus wie ein leerer EPG, ist aber nur eine falsche Anzeige.</p>
+<p>Das Zeitfenster ist zu kurz. Manche Apps laden standardmäßig nur 24 Stunden. Stell in den EPG-Einstellungen auf 3 bis 7 Tage, damit die Daten überhaupt vollständig ankommen.</p>
+<h2>Der saubere Aufbau</h2>
+<p>Eine stabile Kette sieht so aus: LAN-Kabel oder 5-GHz-WLAN, Gerät mit HEVC-Unterstützung, Player mit Xtream-Codes-Zugang, EPG-Quelle mit korrekter Zeitzone und mindestens drei Tagen Vorlauf. Wer diese vier Punkte einmal dokumentiert, muss bei der nächsten Störung nicht raten.</p>
+<p>Eine Schritt-für-Schritt-Anleitung für Player und M3U-Zugang steht im Ratgeber: <a href="https://www.streampunkt.pro/ratgeber/iptv-m3u-xtream-codes/">Ratgeber: IPTV mit M3U und Xtream Codes einrichten</a></p>
+<p>Dort findest du auch, wie du die Senderliste nach dem Einrichten dauerhaft sicherst, damit ein Gerätewechsel nicht wieder bei null beginnt.</p>
+</article>
+<footer>Technischer Ratgeber zu IPTV, 4K und EPG. Stand Dezember 2026.</footer>
+</body>
+</html>
